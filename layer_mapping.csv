@@ -74,3 +74,12 @@ Land Use Change: ShrubChange,vector,change_vector_ShrubChange,,change_vector_Shr
 Mission Antyodaya,vector,antyodaya_2020_vector,,antyodaya_2020_vector,Antyodaya 2020,antyodaya_2020,,,antyodaya20_{district}_{block},,
 Tree canopy cover density,vector,ccd_vector_2017_2023,,ccd_vector_2017_2023,Ccd Vector,tree_ccd_vector,,,ccd_vector_{district}_{block}_2017_2023,,
 Tree canopy height,vector,ch_vector_2017_2023,,ch_vector_2017_2023,Canopy Height Vector,canopy_height_vector,,,ch_vector_{district}_{block}_2017_2023,,
+PM2.5 Air Pollution,vector,pm25,,pm25,PM2.5 Air Pollution,pm25,1998,2020,pm25_{district}_{block},,"air quality, pollution, socio-environmental"
+Relative Wealth Index and Population 2021,vector,rwi,,rwi,Relative Wealth Index and Population 2021,rwi,2021,2021,rwi_{district}_{block},,"socio-economic, wealth, demographics"
+VIIRS Night Lights,vector,viirs_nightlights,,viirs_nightlights,VIIRS Night Lights,viirs_nightlights,2012,2023,viirs_{district}_{block},,"socio-economic, nightlights, infrastructure"
+VCF Tree Cover,vector,vcf_forest,,vcf_forest,VCF Tree Cover,vcf_forest,2001,2020,vcf_{district}_{block},,"forestry, tree cover, land use"
+SECC Consumption and Poverty,vector,secc_consumption,,secc_consumption,SECC Consumption and Poverty,secc_consumption,2012,2012,secc_cons_{district}_{block},,"socio-economic, consumption, poverty"
+Economic Census 2013,vector,economic_census,,economic_census,Economic Census 2013,economic_census,2013,2013,ec13_{district}_{block},,"socio-economic, enterprises, employment"
+Aspirational Blocks Scorecard and Clusters,vector,abp_block_scorecard,,abp_block_scorecard,Aspirational Blocks Scorecard and Clusters,abp_block_scorecard,2025,2026,abp_scorecard_{district}_{block},,"socio-economic, aspirational blocks, governance, health, education"
+Aspirational Blocks Quarterly Trajectory and Delta Ranks,vector,abp_block_trajectory,,abp_block_trajectory,Aspirational Blocks Quarterly Trajectory and Delta Ranks,abp_block_trajectory,2023,2026,abp_trajectory_{district}_{block},,"socio-economic, aspirational blocks, governance, time series"
+Pan-India District Development Profile (ABP Multi-Ministry),vector,abp_district_profile,,abp_district_profile,Pan-India District Development Profile (ABP Multi-Ministry),abp_district_profile,2019,2026,abp_district_{district}_{block},,"socio-economic, districts, health, education, water, agriculture"
